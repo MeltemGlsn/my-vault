@@ -300,19 +300,78 @@ h1 {
     color: var(--color-text);
 }
 
-/* ===== Small screens ===== */
-@media (max-width: 700px) {
-    .entries-grid {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .entry-card.wide,
-    .entry-card.full {
-        grid-column: auto;
-    }
-
-    nav {
-        order: 3;
-        width: 100%;
-    }
+/* ===== Vault ===== */
+.vault-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
+
+.vault-row {
+    padding: 22px 24px;
+    background-color: var(--color-card);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.row-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.row-top .entry-date {
+    margin: 0;
+}
+
+/* In a row the tags sit next to the date, not at the bottom */
+.row-top .tags {
+    margin: 0;
+    padding: 0;
+}
+
+.row-top .tags li {
+    background-color: var(--color-card-soft);
+}
+
+.row-menu {
+    margin-left: auto;
+    /* pushes the button to the right edge */
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--color-muted);
+    cursor: pointer;
+}
+
+.row-menu:hover {
+    background-color: var(--color-card-soft);
+    color: var(--color-text);
+}
+
+.vault-row .entry-title {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.vault-row .entry-body {
+
+    /* ===== Small screens ===== */
+    @media (max-width: 700px) {
+        .entries-grid {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .entry-card.wide,
+        .entry-card.full {
+            grid-column: auto;
+        }
+
+        nav {
+            order: 3;
+            width: 100%;
+        }
+    }
