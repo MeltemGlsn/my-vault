@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My ITOL Vault: a digital diary for daily reflections.">
+    <meta name="author" content="Meltem Gulsen">
+    <title>My ITOL Vault</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/5fc1d509d9.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">My ITOL Vault</a>
+
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="index.html" class="active">Journal</a></li>
+                    <li><a href="vault.html">Vault</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a class="btn-primary" href="new-entry.html">New Entry</a>
+                <a class="profile" href="vault.html" aria-label="Profile">
+                    <i class="fa-solid fa-circle-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container narrow">
+            <section class="page-intro">
+                <h1>Daily Reflections</h1>
+                <p>A sanctuary for your thoughts. Captured in the quiet moments between the noise of the world.</p>
+            </section>
+
+            <!-- Milestone 4: JavaScript will replace these hard-coded cards -->
+            <section class="entries-grid" id="entriesGrid">
+                <article class="entry-card wide">
+                    <p class="entry-date">March 24, 2026</p>
+                    <h2 class="entry-title">The silence of the early morning is where the best ideas are born.</h2>
+                    <p class="entry-body">I woke up at 5:00 AM today. There is a specific kind of stillness that exists
+                        before the city wakes up. It feels like the world is holding its breath...</p>
+                </article>
+
+                <article class="entry-card compact">
+                    <p class="entry-date">December 25, 2025</p>
+                    <h2 class="entry-title">Rethinking the project architecture.</h2>
+                    <p class="entry-body">Spent the afternoon sketching out new user flows. Simplification is harder
+                        than complexity.</p>
+                    <ul class="tags">
+                        <li>Work</li>
+                        <li>Ideas</li>
+                    </ul>
+                </article>
+
+                <article class="entry-card compact">
+                    <p class="entry-date">August 21, 2025</p>
+                    <h2 class="entry-title">The rain in the city.</h2>
+                    <p class="entry-body">The way the neon lights reflect on the wet pavement tonight is mesmerizing.
+                    </p>
+                    <ul class="tags">
+                        <li>Poetry</li>
+                    </ul>
+                </article>
+
+                <article class="entry-card wide">
+                    <p class="entry-date">August 23, 2025</p>
+                    <h2 class="entry-title">Notes on intentionality and the digital space.</h2>
+                    <p class="entry-body">Why do we feel the need to document everything? Perhaps it's an anchor against
+                        the fleeting nature of time...</p>
+                </article>
+
+                <article class="entry-card full">
+                    <p class="entry-date">July 14, 2025</p>
+                    <h2 class="entry-title">A walk without a destination.</h2>
+                    <p class="entry-body">No map, no plan, no phone. Just the next corner and whatever waited there.</p>
+                </article>
+            </section>
+
+            <section class="inspire">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                <h2>Feeling inspired?</h2>
+                <p>Your vault is waiting for its next entry.</p>
+                <a href="new-entry.html">Start writing now</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 My ITOL Vault. Designed for reflection.</span>
+            <ul class="footer-links">
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="vault.html">Archive</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
