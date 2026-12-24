@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My ITOL Vault: a digital diary for daily reflections.">
+    <meta name="author" content="Meltem Gulsen">
+    <title>New Entry | My ITOL Vault</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/5fc1d509d9.js" crossorigin="anonymous"></script>
+    <script src="new-entry.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">My ITOL Vault</a>
+
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="vault.html">Archive</a></li>
+                    <li><a href="new-entry.html" class="active">New Entry</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+
+                <a class="profile" href="vault.html" aria-label="Profile">
+                    <i class="fa-solid fa-circle-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container editor-layout">
+            <aside class="editor-hint">
+                <p class="hint-label">Depth insight</p>
+                <p>Write without judgment. The vault remembers only what you choose to ink.</p>
+            </aside>
+            <form class="editor" id="entryForm">
+                <div class="editor-head">
+                    <p class="entry-date" id="entryDate">Wednesday, May 22 2024</p>
+                    <label for="entryTitle" class="visually-hidden">Title</label>
+                    <input type="text" id="entryTitle" class="title-input" placeholder="Untitled Reflection"
+                        autocomplete="off">
+                </div>
+
+                <div class="tag-row">
+                    <label for="entryTag" class="visually-hidden">Tag</label>
+                    <select id="entryTag" class="tag-select">
+                        <option value="Thoughtful">Thoughtful</option>
+                        <option value="Reflection">Reflection</option>
+                        <option value="Idea">Idea</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Work">Work</option>
+                        <option value="Gratitude">Gratitude</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Poetry">Poetry</option>
+                    </select>
+                </div>
+
+                <label for="entryBody" class="visually-hidden">Reflection</label>
+                <textarea id="entryBody" class="body-input" placeholder="Begin your reflection..."></textarea>
+
+                <div class="editor-actions">
+                    <div class="editor-tools">
+                        <span><i class="fa-solid fa-image" aria-hidden="true"></i> Insert Memory</span>
+                        <span><i class="fa-solid fa-lock" aria-hidden="true"></i> Private</span>
+                    </div>
+                    <button type="reset" class="btn-text">Discard</button>
+                    <button type="submit" class="btn-primary" id="saveBtn">Save Entry</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 My ITOL Vault. Designed for reflection.</span>
+            <ul class="footer-links">
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="vault.html">Archive</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
