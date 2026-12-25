@@ -5,6 +5,7 @@ const bodyInput = document.querySelector("#entryBody");
 const tagSelect = document.querySelector("#entryTag");
 
 
+
 saveBtn.addEventListener("click", (e) => {
     e.preventDefault();
 
@@ -21,6 +22,11 @@ saveBtn.addEventListener("click", (e) => {
     });
     const entry = { title, body, tag, date };
 
+    const entries = JSON.parse(localStorage.getItem("entries")) || [];
+    entries.unshift(entry);
 
-    console.log(entry);
+    localStorage.setItem("entries", JSON.stringify(entries));
+
+    entryForm.reset();
+    window.location.href = "index.html";
 });

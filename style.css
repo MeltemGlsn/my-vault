@@ -234,6 +234,10 @@ h1 {
     color: var(--color-muted);
 }
 
+.entry-card:not(.compact) .tags li {
+    background-color: var(--color-card-soft);
+}
+
 /* ===== Feeling inspired ===== */
 .inspire {
     margin-top: 16px;
