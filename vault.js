@@ -3,7 +3,7 @@ const entries = JSON.parse(localStorage.getItem("entries")) || [];
 
 
 if (entries.length > 0) {
-    entryGrid.textContent = "";
+    entrySection.textContent = "";
     entries.forEach((entry) => {
         const entryCard = document.createElement("article");
         entryCard.classList.add("vault-row");
